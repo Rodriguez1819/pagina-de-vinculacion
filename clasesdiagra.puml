@@ -1,0 +1,96 @@
+@startuml
+
+package modelo {
+    class Carrera
+    class Empresa
+    class Usuario
+    class Sugerencia
+    class Session
+    class ConexionBD
+    class Comprobarconexion
+    class LoginModelo
+    class CambiarPreguntasSeguridadModelo
+    class RespuestasSeguridadModelo
+    class UsuarioDAO
+}
+
+package modelo.dao {
+    class CarreraDAO
+    class EmpresaDAO
+    class SugerenciaDAO
+}
+
+package Controlador {
+    class AdministrarCarrerasControlador
+    class CambiarPreguntasSeguridadControlador
+    class CatalogoEmpresasControlador
+    class GestionEmpresasControlador
+    class LoginControlador
+    class RealizarSugerenciaControlador
+    class RecuperarPasswordControlador
+    class RegistrarEmpresaControlador
+    class RolSelectorControlador
+    class ValidarSugerenciasControlador
+}
+
+package Vistas {
+    class AdministrarCarrerasFrame
+    class CambiarPreguntasSeguridadFrame
+    class CatalogoEmpresasFrame
+    class GestionEmpresasFrame
+    class LoginFrame
+    class MainWindow
+    class MenuPrincipalAlumno
+    class MenuPrincipalEncargada
+    class RealizarSugerenciaFrame
+    class RecuperarPasswordVista
+    class RegistrarEmpresaFrame
+    class RolSelectorFrame
+    class ValidarSugerenciasFrame
+}
+
+package ui {
+    class FlatLafSetup
+    class GradientSidebar
+    class ModernButton
+}
+
+package util {
+    class Catalogos
+    class SecurityUtil
+}
+
+package main {
+    class Main
+}
+
+// Relaciones sugeridas (puedes ajustarlas según tu código real)
+UsuarioDAO --> Usuario
+CarreraDAO --> Carrera
+EmpresaDAO --> Empresa
+SugerenciaDAO --> Sugerencia
+
+LoginControlador --> LoginModelo
+LoginControlador --> UsuarioDAO
+LoginControlador --> LoginFrame
+
+AdministrarCarrerasControlador --> CarreraDAO
+AdministrarCarrerasControlador --> AdministrarCarrerasFrame
+
+GestionEmpresasControlador --> EmpresaDAO
+GestionEmpresasControlador --> GestionEmpresasFrame
+
+RealizarSugerenciaControlador --> SugerenciaDAO
+RealizarSugerenciaControlador --> RealizarSugerenciaFrame
+
+RecuperarPasswordControlador --> RecuperarPasswordVista
+
+RegistrarEmpresaControlador --> RegistrarEmpresaFrame
+
+RolSelectorControlador --> RolSelectorFrame
+
+ValidarSugerenciasControlador --> ValidarSugerenciasFrame
+
+Main --> MainWindow
+
+@enduml

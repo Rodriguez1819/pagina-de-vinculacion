@@ -1,0 +1,5 @@
+? Conexión exitosa a la base de datos.
+? Conexión exitosa a la base de datos.
+Las contraseñas ya están en formato hash.
+Ventana minimizada.
+Ventana restaurada.
